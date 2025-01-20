@@ -1,0 +1,15 @@
+<%= form_with url: providers_path, method: :post, local: true do |form| %>
+  <div class="flex flex-row" data-controller="npi-input" data-utils-string-value="hidden">
+    <%= form.text_field :npi_number, 
+      data: {  target: "npi-input.input", action: "input->npi-input#validateInput"  }, 
+      class: "bg-tab-gray text-white rounded-3xl w-full",
+      pattern: "[0-9]{10}", 
+      maxlength: 10, 
+      title: "NPI should consist of exactly 10 integers",
+      required: true %>
+      <button type="submit" class="px-3">
+        <%= render partial: '/shared/icons/search' %>
+      </button>
+  </div>
+<% end %>
+  

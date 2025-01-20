@@ -1,0 +1,7 @@
+FactoryBot.define do
+    factory :provider do
+      npi { Faker::Number.number(digits: 10) }
+      response_data {{"created_epoch"=>"1626796572000", "enumeration_type"=>"NPI-1", "last_updated_epoch"=>"1626796572000", "number"=>"1851964753", "addresses"=>[{"country_code"=>"US", "country_name"=>"United States", "address_purpose"=>"MAILING", "address_type"=>"DOM", "address_1"=>"2035 ABRAZO DR", "city"=>"WEST COVINA", "state"=>"CA", "postal_code"=>"917914059", "telephone_number"=>"626-429-3246"}, {"country_code"=>"US", "country_name"=>"United States", "address_purpose"=>"LOCATION", "address_type"=>"DOM", "address_1"=>"225 S LAKE AVE STE 300", "city"=>"PASADENA", "state"=>"CA", "postal_code"=>"911013009", "telephone_number"=>"626-432-7270"}], "practiceLocations"=>[], "basic"=>{"first_name"=>"#{Faker::Name.first_name}", "last_name"=>"#{Faker::Name.last_name}", "middle_name"=>"#{Faker::Name.middle_name}", "credential"=>"BS Psychology", "sole_proprietor"=>"NO", "gender"=>"F", "enumeration_date"=>"2021-07-20", "last_updated"=>"2021-07-20", "certification_date"=>"2021-07-16", "status"=>"A"}, "taxonomies"=>[{"code"=>"106S00000X", "taxonomy_group"=>"", "desc"=>"Behavior Technician", "state"=>nil, "license"=>nil, "primary"=>true}], "identifiers"=>[], "endpoints"=>[], "other_names"=>[]}}
+    end
+  end
+  

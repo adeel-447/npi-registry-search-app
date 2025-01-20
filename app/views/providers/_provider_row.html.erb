@@ -1,0 +1,17 @@
+<tr class="w-full border-b border-blue-400/75" id="<%= dom_id(provider) %>">
+  <td class="text-gray-200 p-4">
+    <%= provider.full_name %>
+  </td>
+  <td class="text-gray-200 p-4">
+    <%= provider.npi %>
+  </td>
+  <td class="text-gray-200 p-4">
+    <%= provider.primary_address %>
+  </td>
+  <td class="text-gray-200 p-4">
+    <%= provider.primary_taxonomy.desc %>
+  </td>
+  <td>
+    <%= button_to "more info", provider_path(frame: dom_id(provider), url: provider_path(provider), id: provider.id), method: :get, class: "flex justify-center text-center px-3 py-1 text-md font-light text-white bg-blue-500 hover:bg-blue-700 rounded-full" %>
+  </td>
+</tr>
